@@ -6,7 +6,7 @@ Built as a team project (2023) by GitHub users tanmayhinge, jaitlimaye and belwa
 
 ## Tech
 
-- Python, Django 4.1, Django REST Framework
+- Python 3.12, Django 5.2, Django REST Framework
 - PostgreSQL in deployment, SQLite for local development
 - Docker
 
