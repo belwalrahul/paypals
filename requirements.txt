@@ -1,5 +1,4 @@
-asgiref==3.6.0
-Django==4.1.4
-psycopg2-binary==2.9.5
-djangorestframework==3.14.0
-sqlparse==0.2.4
+Django>=5.2,<5.3
+djangorestframework>=3.16,<3.17
+psycopg2-binary>=2.9.9,<3
+requests>=2.32.4,<3
